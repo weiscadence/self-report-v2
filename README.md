@@ -1,3 +1,5 @@
+> **Moved to https://github.com/weiscadence/honest-evals/tree/main/studies/self-report-v2**. This repository is archived and read-only.
+
 # self-report-v2
 
 Can you trust an AI agent's account of what it did?
